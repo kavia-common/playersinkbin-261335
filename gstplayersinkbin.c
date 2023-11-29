@@ -747,7 +747,7 @@ plug_pad (GstPlayerSinkBin * playersinkbin, GstPad * demux_src_pad)
 
        	gst_bin_add(GST_BIN(playersinkbin), playersinkbin->m_audio_parser);
 	gst_bin_add(GST_BIN(playersinkbin), playersinkbin->m_adec);
-        gst_util_set_object_arg(G_OBJECT(playersinkbin->audio_sink), "sync", "false");
+        //gst_util_set_object_arg(G_OBJECT(playersinkbin->audio_sink), "sync", "false");
 
            /******** Linking audio elements**********/
 	if(!gst_element_link(playersinkbin->m_aqueue, playersinkbin->m_audio_parser))
